@@ -1,0 +1,15 @@
+🗄️ Advanced SQL: 10 business questions
+
+I worked through rankings, cohorts and retention on a sample shop database.
+
+✅ RANK and DENSE_RANK
+✅ LAG for month-on-month growth
+✅ Running total and moving average
+✅ CASE for customer segments
+✅ CTEs for cohort and retention analysis
+
+My takeaway: window functions let you compare rows without losing the detail.
+
+GitHub: [your repo link]
+
+#SQL #DataAnalytics #WindowFunctions #BTech #AIandDS #LearningInPublic
